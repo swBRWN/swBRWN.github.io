@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code: Hive Zero - Roguelite tank shooter for Android</title>
+<meta name="description" content="Blast alien bug swarms in a roguelite tank game. Fuse weapons, beat the bosses. Free on Google Play.">
+<meta name="theme-color" content="#050a14">
+<meta property="og:title" content="Code: Hive Zero">
+<meta property="og:description" content="Blast alien bug swarms in a roguelite tank game. Fuse weapons, beat the bosses.">
+<meta property="og:image" content="https://swbrwn.github.io/img/hero.jpg">
+<meta property="og:url" content="https://swbrwn.github.io/">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<style>
+:root { --bg: #050a14; --panel: #0c1526; --text: #e6ecf5; --muted: #9aa7bd; --cyan: #5ee6ff; --lime: #d7f23c; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+.hero { display: block; width: 100%; height: auto; border-radius: 12px; }
+h1 { font-size: 1.9rem; margin: 28px 0 12px; color: var(--cyan); letter-spacing: 0.02em; }
+.lead { font-size: 1.1rem; max-width: 640px; }
+.play { display: inline-block; margin: 8px 0 32px; padding: 14px 26px; border-radius: 10px; background: var(--lime); color: #0b1400; font-weight: 700; font-size: 1.05rem; text-decoration: none; }
+.play:hover, .play:focus { background: #e6ff5a; }
+.shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 32px; }
+.shots img { width: 100%; height: auto; border-radius: 10px; background: var(--panel); }
+ul.features { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+ul.features li { background: var(--panel); border-radius: 10px; padding: 14px 16px; }
+ul.features strong { display: block; color: var(--cyan); }
+footer { border-top: 1px solid #1b2740; margin-top: 40px; padding-top: 20px; color: var(--muted); font-size: 0.95rem; }
+footer a { color: var(--text); }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 8px; }
+@media (max-width: 600px) {
+  h1 { font-size: 1.6rem; }
+  .shots { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  ul.features { grid-template-columns: 1fr; }
+  .play { display: block; text-align: center; }
+}
+</style>
+</head>
+<body>
+<main>
+<img class="hero" src="img/hero.jpg" width="1024" height="500" alt="Code: Hive Zero. A green tank drives into a swarm of pink alien bugs on a ruined city road. The bugs came first. Now it's our turn.">
+
+<h1>Code: Hive Zero</h1>
+<p class="lead">A fast roguelite tank game for one thumb. Your cannon fires on its own while an alien bug swarm pours down the road. You steer, pick an upgrade every few waves, and build a different war machine every run.</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.rocketpuncher.hivezero">Play free on Google Play</a>
+
+<div class="shots">
+<img src="img/shot-1.jpg" width="540" height="960" loading="lazy" alt="The tank fires into a swarm of bugs in a green biotech zone.">
+<img src="img/shot-2.jpg" width="540" height="960" loading="lazy" alt="Choosing between two upgrade cards.">
+<img src="img/shot-3.jpg" width="540" height="960" loading="lazy" alt="The tank fights The Warden, the final boss.">
+</div>
+
+<ul class="features">
+<li><strong>One thumb, short runs</strong>Drag to steer in portrait. A level takes a few minutes.</li>
+<li><strong>Five chapters, five bosses</strong>25 levels from the first wave on Earth to the Hive Fortress, then an endless mode.</li>
+<li><strong>Fuse your weapons</strong>Railgun, rockets, flamer, tesla, drones and more, with six fusions to find.</li>
+<li><strong>Fair free-to-play</strong>Plays offline, no account. Rewarded ads are your choice, and coins can't be bought.</li>
+</ul>
+
+<footer>
+<nav>
+<a href="https://sites.google.com/view/codehivezeroprivacypolicy">Privacy Policy</a>
+<a href="terms.html">Terms of Service</a>
+<a href="mailto:rocketpuncherrox@gmail.com">Contact: rocketpuncherrox@gmail.com</a>
+</nav>
+<p>&copy; 2027 Rocket Puncher</p>
+</footer>
+</main>
+</body>
+</html>
